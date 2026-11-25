@@ -55,7 +55,7 @@ except ValueError:
 
 
 
-
+# VIGADEPARANDUS
 
 
 # print("Aastaaeg") # siin oli kaks erinevat märki, " ja ', tegin mõlemad " märgiks
