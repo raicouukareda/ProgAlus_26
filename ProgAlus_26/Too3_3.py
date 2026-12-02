@@ -24,6 +24,7 @@ else:
     print("Suurim number:", suurim)
     print()
     tagurpidi = 0
+    b = arv # lisasin b=arv
     while b > 0:
         tagurpidi = tagurpidi * 10 + b % 10
         b = b // 10
