@@ -4,7 +4,7 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>cacaaef4-ebb0-49bf-ae62-11284020b1a9</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>Too3_1.py</StartupFile>
+    <StartupFile>Too3_3.py</StartupFile>
     <SearchPath>
     </SearchPath>
     <WorkingDirectory>.</WorkingDirectory>
@@ -30,6 +30,7 @@
     <Compile Include="Too2_1.py" />
     <Compile Include="Too2_5.py" />
     <Compile Include="Too3_1.py" />
+    <Compile Include="Too3_3.py" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="too2_1ülesanne9.png" />
