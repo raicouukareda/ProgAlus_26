@@ -17,7 +17,7 @@ else:
     while b > 0:
         number = b % 10
         summa += number # pluss ja võrdusmärk olid tagurpidi
-        if number < suurim:
+        if number > suurim: # '<' oli vale, muutsin selle '>'
             suurim = number
         b = b // 10
     print("Numbrite summa:", summa) # puudus koma enne summa, lisasin
